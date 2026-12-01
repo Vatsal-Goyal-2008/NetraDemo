@@ -257,4 +257,18 @@ tbody tr.selected-row
     background: #254568;
     outline: 1px solid #438cff;
 }
+.status-online {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #39d6a0;
+    font-weight: 500;
+}
 
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background: #39d6a0;
+    border-radius: 50%;
+    display: inline-block;
+}
