@@ -284,3 +284,44 @@ tbody td:nth-child(3) {
     font-size: 12px;
     margin-top: 12px;
 }
+
+.media-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.media-card {
+    min-width: 0;
+    padding: 22px;
+    background: #14243a;
+    border: 1px solid #2a4262;
+    border-radius: 12px;
+}
+
+.media-card h2 {
+    margin-bottom: 14px;
+    font-size: 17px;
+}
+
+.media-card p {
+    margin-bottom: 14px;
+    color: #91a8c5;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.media-card img,
+.media-card video {
+    display: block;
+    width: 100%;
+    max-height: 360px;
+    border-radius: 8px;
+    object-fit: contain;
+}
+
+@media (max-width: 640px) {
+    .media-grid {
+        grid-template-columns: 1fr;
+    }
+}
